@@ -1,5 +1,5 @@
 <div class="py-12">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-custom mx-auto px-4 sm:px-6 lg:px-8">
         <div class="mb-8">
             <h2 class="text-3xl font-bold text-gray-900">{{ $step === 1 && $categoryMode ? 'Create Category' : 'Create Asset' }}</h2>
             <p class="mt-2 text-gray-600">Step {{ $step }} of 5</p>

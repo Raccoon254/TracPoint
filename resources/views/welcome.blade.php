@@ -135,7 +135,7 @@
 
 <main class="content-wrapper">
     <!-- Hero Section -->
-    <section class="relative z-50 pt-32 md:pt-56 pb-44 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <section class="relative z-50 pt-32 md:pt-56 pb-44 px-4 sm:px-6 lg:px-8 max-w-custom mx-auto">
         <div class="text-center space-y-8 relative z-50">
             <div class="absolute inset-0 -z-10">
                 <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-teal-300 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-blob"></div>
@@ -164,7 +164,7 @@
 
     <!-- Stats Section -->
     <section class="py-20 bg-emerald-50/50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-custom mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
                 <div class="feature-card bg-white/40 backdrop-blur-sm p-8 rounded-2xl shadow-sm">
                     <div class="text-4xl font-bold text-emerald-600 stats-counter" data-target="1000">0</div>
@@ -183,7 +183,7 @@
     </section>
 
     <!-- Features Grid -->
-    <section id="features" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <section id="features" class="py-20 px-4 sm:px-6 lg:px-8 max-w-custom mx-auto">
         <div class="text-center mb-16">
             <h2 class="text-4xl font-bold text-gray-900 mb-4">Powerful Asset Management Features</h2>
             <p class="text-xl text-gray-600 max-w-2xl mx-auto">
@@ -288,7 +288,7 @@
 
     <!-- Technology Stack -->
     <section class="py-20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-custom mx-auto px-4 sm:px-6 lg:px-8">
             <h2 class="text-4xl font-bold text-center mb-16">Built with Modern Technology</h2>
             <div class="grid grid-cols-3 md:grid-cols-6 gap-8 items-center justify-items-center">
                 <!-- Tech stack icons with hover effects -->

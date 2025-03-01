@@ -1,4 +1,4 @@
-<div class="max-w-7xl mx-auto py-6 space-y-6">
+<div class="max-w-custom mx-auto py-6 space-y-6">
     <!-- Header Section with Department Selector and Refresh -->
     <div class="flex justify-between items-center">
         <div class="flex items-center space-x-4">

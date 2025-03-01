@@ -1,5 +1,5 @@
 <div class="py-12">
-    <div class="max-w-7xl mx-auto sm:px-6 lg:px-8">
+    <div class="max-w-custom mx-auto sm:px-6 lg:px-8">
         <!-- User Header Card -->
         <div class="bg-white rounded-lg shadow-sm overflow-hidden mb-6 border border-gray-100">
             <div class="p-6">

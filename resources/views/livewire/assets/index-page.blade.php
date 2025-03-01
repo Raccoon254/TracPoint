@@ -1,7 +1,7 @@
 <div class="min-h-screen py-12 bg-gray-50">
     <!-- Header -->
     <div class="bg-white shadow-sm">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+        <div class="max-w-custom mx-auto px-4 sm:px-6 lg:px-8 py-4">
             <div class="flex items-center justify-between">
                 <h1 class="text-2xl font-bold text-gray-900">Browse Assets</h1>
                 <a href="{{ route('assets.create') }}"
@@ -15,7 +15,7 @@
         </div>
     </div>
 
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <div class="max-w-custom mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
             <!-- Filters Sidebar -->
             <div class="lg:col-span-1 space-y-6">

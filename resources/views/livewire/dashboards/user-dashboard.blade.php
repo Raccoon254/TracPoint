@@ -1,4 +1,4 @@
-<div class="max-w-7xl mx-auto py-6 space-y-6">
+<div class="max-w-custom mx-auto py-6 space-y-6">
     <!-- Header Section with Refresh Button -->
     <div class="flex justify-between items-center">
         <h2 class="text-xl font-semibold text-gray-900">

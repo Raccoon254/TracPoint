@@ -1,6 +1,6 @@
 <!-- Navigation -->
 <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-lg shadow-sm">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-custom mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex justify-between h-16 items-center">
             <!-- Logo -->
             <div class="flex items-center">

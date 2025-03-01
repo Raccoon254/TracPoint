@@ -14,7 +14,7 @@ new class extends Component {
 <nav x-data="{ open: false, profileOpen: false }"
      class="bg-white shadow-sm border-b border-gray-100 fixed w-full top-0 z-50">
     <!-- Primary Navigation Menu -->
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-custom mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex justify-between h-16">
             <div class="flex">
                 <!-- Logo -->

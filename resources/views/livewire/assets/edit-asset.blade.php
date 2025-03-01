@@ -58,7 +58,7 @@
 
     <!-- Add event listeners to all navigation links -->
     <div @click.capture="$event.target.tagName === 'A' && handleNavigation($event)">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-custom mx-auto px-4 sm:px-6 lg:px-8">
             <div class="mb-8">
                 <h2 class="text-3xl font-bold text-gray-900">Edit Asset: {{ $asset->name }}</h2>
                 <p class="mt-2 text-gray-600">Step {{ $step }} of 5</p>
