@@ -48,12 +48,12 @@ TrackPoint is a modern **Asset Management System** built with Laravel, designed 
 
 3. **Install Node.js Dependencies**:
    ```bash
-   npm install
+   pnpm install
    ```
 
 4. **Build Assets**:
    ```bash
-   npm run build
+   pnpm run build
    ```
 
 5. **Set Up Environment File**:
